@@ -280,12 +280,12 @@
     "summary": "说明 JVM 诊断与调优的方法论，涵盖 GC 收集器选型策略、命令行工具、调优流程，以及 G1、ZGC 与 Shenandoah 的参数配置原则与现网实战案例。"
   },
   {
-    "id": "claude-code-superpowers-openspec",
-    "title": "Claude Code + OpenSpec + Superpowers 实战指南",
+    "id": "ai-engineering-workflow-guide",
+    "title": "AI 工程工作流：OpenSpec + OhMyOpenCode + Superpowers + gstack 实战组合",
     "category": "ai",
-    "file": "ai/claude-code-superpowers-openspec.md",
-    "date": "2026-05-09",
-    "summary": "介绍 Claude Code、Superpowers 与 OpenSpec 三款工具的设计定位与功能互补关系，以及通过工具链组合从 Prompt Engineering 过渡到 Specification Engineering 的方式。"
+    "file": "ai/ai-engineering-workflow-guide.md",
+    "date": "2026-05-25",
+    "summary": "分析 OpenSpec、OhMyOpenCode、Superpowers 与 gstack 四款工具的核心能力、重合点与独特价值，给出从需求规格化到发布归档的完整 7 步 AI 工程工作流，以及 AGENTS.md 路由配置与冲突解决方案。"
   },
   {
     "id": "msdp",
@@ -390,5 +390,13 @@
     "file": "algorithm/algorithm-practice.md",
     "date": "2026-05-19",
     "summary": "介绍海量数据处理场景下的核心算法设计，涵盖文件散列分治法、位图法、布隆过滤器、堆排序、前缀树等数据结构的应用，以及 TopK、中位数、去重、频度统计等经典问题的解法与多线程并发算法实战。"
+  },
+  {
+    "id": "agent-development-comprehensive-guide",
+    "title": "AI Agent 开发完全指南：从提示词工程到多 Agent 协同",
+    "category": "ai",
+    "file": "ai/agent-development-comprehensive-guide.md",
+    "date": "2026-05-22",
+    "summary": "系统介绍 AI Agent 开发的完整知识体系，涵盖提示词工程与上下文工程基础、Agent 核心架构与设计要点、Agent 工程与微服务工程的异同分析，基于阿里云开源框架 AgentScope Java 的架构解析与实战演示，深入对比 ReAct/CoT/TradeOff 三种自主决策方案，以及 Agent 任务失败排查体系和多 Agent 协同解决方案。"
   }
 ]
